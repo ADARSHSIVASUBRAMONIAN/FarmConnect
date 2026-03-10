@@ -1,8 +1,8 @@
-# Smart Farmer Helper - AI-Powered Agriculture Platform
+# FarmConnect 🌱 - AI Powered Agriculture Platform
 
 ## 🌾 Overview
 
-Smart Farmer Helper is a comprehensive agricultural platform that empowers farmers with AI-driven insights, modern tools, and community support. This MVP provides essential features for crop management, disease detection, market intelligence, and farmer networking.
+FarmConnect is a comprehensive agricultural platform that empowers farmers with AI-driven insights, modern tools, and community support. This MVP provides essential features for crop management, disease detection, market intelligence, and farmer networking.
 
 ## ✨ Features
 
@@ -227,5 +227,6 @@ For support and questions:
 - Accessibility compliant (WCAG 2.1)
 
 ---
+
 
 Built with ❤️ for farmers worldwide by the Smart Farmer Helper team.
