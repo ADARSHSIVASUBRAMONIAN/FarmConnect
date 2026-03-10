@@ -39,7 +39,7 @@ const Layout = () => {
             <Link to="/" className="mr-6 flex items-center space-x-2">
               <Sprout className="h-8 w-8 text-primary" />
               <span className="hidden font-bold sm:inline-block text-xl">
-                Smart Farmer
+                FarmConnect
               </span>
             </Link>
             <nav className="flex items-center space-x-6 text-sm font-medium">
@@ -120,7 +120,7 @@ const Layout = () => {
             </p>
           </div>
           <p className="text-center text-sm text-muted-foreground md:text-left">
-            © 2024 Smart Farmer Helper. All rights reserved.
+            © 2024 FarmConnect. All rights reserved.
           </p>
         </div>
       </footer>
